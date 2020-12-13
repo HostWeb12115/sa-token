@@ -21,6 +21,13 @@ public class StpUtil {
 	
 	// =================== 获取token 相关 ===================
 
+	/**
+	 * 返回token名称 
+	 * @return 此StpLogic的token名称
+	 */
+	public static String getTokenName() {
+ 		return stpLogic.getTokenName();
+ 	}
 
 	/**
 	 *  获取当前tokenValue
