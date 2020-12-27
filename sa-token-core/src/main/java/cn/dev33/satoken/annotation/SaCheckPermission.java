@@ -22,21 +22,9 @@ public @interface SaCheckPermission {
 	String [] value() default {};
 
 	/**
-	 * 需要验证的权限码 (int类型)
-	 * @return 需要验证的权限码 (int类型)
+	 * 指定验证模式是AND还是OR，默认AND
+	 * @return 验证模式
 	 */
-	int [] valueInt() default {};
-
-	/**
-	 * 需要验证的权限码 (long类型) 
-	 * @return 需要验证的权限码 (long类型) 
-	 */
-	long [] valueLong() default {};
-	
-	/**
-	 * 是否属于and型验证，true=必须全部具有，false=只要具有一个就可以通过 
-	 * @return 是否属于and型验证
-	 */
-	boolean isAnd() default true;
+	SaMode mode() default SaMode.AND;
 	
 }
